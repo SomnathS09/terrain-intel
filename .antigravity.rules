@@ -1,0 +1,1 @@
+ALWAYS wrap terminal commands when using run_command for Windows compatibility: cmd /c [command] & ::

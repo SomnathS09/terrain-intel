@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+
+# you should also ignore these
+cache/
+ipb_data/
+
